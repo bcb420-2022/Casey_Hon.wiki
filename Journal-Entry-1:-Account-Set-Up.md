@@ -8,13 +8,13 @@ Actual Duration:
 1. Join bcb420-2022 GitHub and initialize Wiki and Journal pages.
 2. Install docker.
 3. Run a container: `docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2022`
-4. Open web browser and go to localhost:8787, enter username as 'rstudio' and password as 'changeit'
-
-
+4. Open web browser and go to localhost:8787 and entered credentials.
 
 ## Results
+- In Docker Desktop, I could see the container running in the Containers/Apps tab, and the bcb420-base-image in the Images tab to confirm these were working properly.
 
 ## Conclusion and Outlook 
+This quick set up helped me get a overview of what Docker's purpose is and a basic workflow. I have definitely run into similar issues as the one outlined in the video, especially when I am in the middle of more than one project that may depend on a variety of different packages, or when using packages that are being updated in real time. I'm excited to see how to incorporate Docker into my future projects.
 
 ### Notes
 Docker terminology:
