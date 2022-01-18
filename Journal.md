@@ -2,7 +2,7 @@
 ## Objective
 To set up my repository, personal page info, and get started on journal entries.
 Estimated Duration: 1 hour
-Actual Duration:
+Actual Duration: 1 hour
 
 ## Procedure
 1. Join bcb420-2022 GitHub and initialize Wiki and Journal pages.
@@ -20,5 +20,13 @@ This quick set up helped me get a overview of what Docker's purpose is and a bas
 Docker terminology:
 - Images: blueprints of app, basis of containers (you 'pull' an image)
 - Containers: created from Docker images and runs the app (you create a container by using 'docker run')
+
+***
+# Journal Entry 2 - Plagiarism and academic integrity
+## Objective
+To understand how to avoid plagiarizing and strategies to maintain academic integrity.
+Estimated Duration: 0.5 hours
+Actual Duration: 
+
 
 ## References
