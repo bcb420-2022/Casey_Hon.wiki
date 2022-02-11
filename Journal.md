@@ -1,7 +1,9 @@
 # Journal Entry 1 - Account Set Up
 ## Objective
 To set up my repository, personal page info, and get started on journal entries.
+
 Estimated Duration: 1 hour
+
 Actual Duration: 1 hour
 
 ## Procedure
