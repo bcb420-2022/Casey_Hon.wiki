@@ -48,6 +48,7 @@ c) Based on Casey Hon's Journal Entry 5.
 * Lötscher, J., Martí i Líndez, A.-A., Kirchhammer, N., Cribioli, E., Giordano, G., Trefny, M. P., Lenz, M., Rothschild, S. I., Strati, P., Künzli, M., Lotter, C., Schenk, S. H., Dehio, P., Löliger, J., Litzler, L., Schreiner, D., Koch, V., Page, N., Lee, D., … Hess, C. (2022). Magnesium sensing via LFA-1 regulates CD8+ T&nbsp;cell effector function. Cell. https://doi.org/10.1016/j.cell.2021.12.039 
 * chemdork123. 'data' must be 2-dimensional (e.g. data frame or matrix) RShiny. StackOverflow. https://stackoverflow.com/questions/67222675/data-must-be-2-dimensional-e-g-data-frame-or-matrix-rshiny
 
+***
 # Journal Entry 3 - Selecting an Expression Dataset
 ## Objective
 To find an interesting expression dataset for use in Assignment 1.
@@ -63,7 +64,7 @@ Dataset of interest: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE4564
 
 Link to RNotebook: [https://github.com/bcb420-2022/Casey_Hon/blob/main/a1_casey.Rmd](https://github.com/bcb420-2022/Casey_Hon/blob/main/a1_casey.Rmd)
 
-
+***
 # Template Journal
 ## Objective
 xxxxx
