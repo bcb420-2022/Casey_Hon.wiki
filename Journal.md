@@ -25,8 +25,10 @@ Docker terminology:
 # Journal Entry 2 - Plagiarism and academic integrity
 ## Objective
 To understand how to avoid plagiarizing and strategies to maintain academic integrity.
+
 Estimated Duration: 0.5 hours
-Actual Duration: 
+
+Actual Duration: 0.5 hour
 
 ## Procedure
 1. Put a model for a reference of:
@@ -52,7 +54,10 @@ c) Based on Casey Hon's Journal Entry 5.
 # Journal Entry 3 - Selecting an Expression Dataset
 ## Objective
 To find an interesting expression dataset for use in Assignment 1.
+
 Estimated Duration: 0.5 hours
+
+
 Actual Duration: 0.75 hours
 
 ## Procedure
