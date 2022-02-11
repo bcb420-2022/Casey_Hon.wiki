@@ -52,11 +52,15 @@ c) Based on Casey Hon's Journal Entry 5.
 ## Objective
 To find an interesting expression dataset for use in Assignment 1.
 Estimated Duration: 0.5 hours
-Actual Duration:
+Actual Duration: 0.75 hours
 
 ## Procedure
-1. Set up GEOmetadb to query what datasets are available.
-2. 
+1. Used GEO DataSet Browser to identify dataset of interest.
+2. Initialized RNotebook for Assignment.
+
+## Results
+Dataset of interest: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45643](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45643)
+Link to RNotebook: [https://github.com/bcb420-2022/Casey_Hon/blob/main/a1_casey.Rmd](https://github.com/bcb420-2022/Casey_Hon/blob/main/a1_casey.Rmd)
 
 
 # Template Journal
