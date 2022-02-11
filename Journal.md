@@ -60,7 +60,8 @@ Actual Duration: 0.75 hours
 2. Initialized RNotebook for Assignment.
 
 ## Results
-Dataset of interest: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45643](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45643)
+Dataset of interest: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57820](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57820)
+
 
 Link to RNotebook: [https://github.com/bcb420-2022/Casey_Hon/blob/main/a1_casey.Rmd](https://github.com/bcb420-2022/Casey_Hon/blob/main/a1_casey.Rmd)
 
