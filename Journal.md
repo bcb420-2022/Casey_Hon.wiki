@@ -67,8 +67,8 @@ Actual Duration: 0.75 hours
 2. Initialized RNotebook for Assignment.
 
 ## Results
-Dataset of interest: [Mouse modeling dissecting macrophage-breast cancer communication uncovered roles of PYK2 in macrophage recruitment and breast tumorigenesis](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193168)
-
+Dataset of interest: [A leukemia-protective germline variant mediates chromatin module formation via transcription factor nucleation](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162387)
+* Had a hard time identifying one that fit into the Assignment requirements without properly understanding how to read the GEO Accession pages and identifying the number of biological replicates, etc.
 
 Link to RNotebook: [https://github.com/bcb420-2022/Casey_Hon/blob/main/a1_casey.Rmd](https://github.com/bcb420-2022/Casey_Hon/blob/main/a1_casey.Rmd)
 
