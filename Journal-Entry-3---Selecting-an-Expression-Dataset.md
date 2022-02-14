@@ -12,7 +12,9 @@ Actual Duration: 2 hours
 
 ## Results
 * Tried to use the GEOmetadb package from Lecture 3 but was having issues with installing due to timeout error, so opted for browser version instead.
+
 Dataset of interest: [A leukemia-protective germline variant mediates chromatin module formation via transcription factor nucleation](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162387)
+
 * Had a hard time identifying one that fit into the Assignment requirements without properly understanding how to read the GEO Accession pages and identifying the number of biological replicates, etc. So it took me a couple tries to get a dataset approved.
 * What helped was sorting the datasets by "Expression profiling by high throughput sequencing" as the _Experiment Type_ and then checking the _Samples_ to see whether there were biological replicates. I also looked over the Supplementary Data files when choosing a dataset to see what the data looked like to ensure they were mapped to unique identifiers and had enough replicates.
 
