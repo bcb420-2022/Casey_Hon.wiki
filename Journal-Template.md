@@ -1,8 +1,9 @@
-***
 # Template Journal
 ## Objective
 xxxxx
+
 Estimated Duration:
+
 Actual Duration:
 
 ## Procedure
