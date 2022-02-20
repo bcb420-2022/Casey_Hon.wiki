@@ -6,7 +6,10 @@ Estimated Duration: 1 hour
 Actual Duration:
 
 ## Procedure
-1.
+1. Choose a normalization technique.
+2. Create plots for before normalization.
+3. Normalize.
+4. Create plots after normalization.
 
 ## Results
 
