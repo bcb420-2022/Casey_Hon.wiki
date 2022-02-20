@@ -14,3 +14,4 @@ Actual Duration:
 ## Conclusions and Outlook
 
 ## Notes/References
+* Aim of normalization: to remove systematic technical effects that occur in the data to ensure that technical bias has minimal impact on the results <ref> Robinson, M. D., Oshlack, A. A scaling normalization method for differential expression analysis of RNA-seq data (2010). Genome Biology 11:R25 </ref>
