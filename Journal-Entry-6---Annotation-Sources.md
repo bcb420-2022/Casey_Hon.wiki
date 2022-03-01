@@ -31,7 +31,7 @@ Actual Duration:
 * The data is in csv format. CSV (comma-separated values) is a very standard file format that uses commas as a delimiter between values.
 
 6.   What identifiers are associated with these annotations?
-
+* The dataset uses their own Cell Line names and associated CCLE Code as identifiers. 
 
 ## Conclusions and Outlook
 
