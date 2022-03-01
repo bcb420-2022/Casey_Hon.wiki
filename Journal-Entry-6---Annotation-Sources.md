@@ -4,7 +4,7 @@ Describe an annotation dataset that adds functional, process, location, disease 
 
 Estimated Duration: 1 hour
 
-Actual Duration:
+Actual Duration: 1 hour
 
 ## Procedure
 1. I looked through [PharmacoDB](https://pharmacodb.pmgenomics.ca/datasets) to identify the [CCLE](https://sites.broadinstitute.org/ccle) dataset. 
@@ -34,6 +34,7 @@ Actual Duration:
 * The dataset uses their own Cell Line names and associated CCLE Code as identifiers. 
 
 ## Conclusions and Outlook
+This dataset looks interesting to use and it's impressive that the 1000-ish cell lines they started with can be continuously expanded on with more and more technologies to produce more data.
 
 ## Notes/References
 Barretina, Jordi et al. “The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity.” Nature vol. 483,7391 603-7. 28 Mar. 2012, doi:10.1038/nature11003
