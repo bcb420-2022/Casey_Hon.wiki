@@ -7,7 +7,8 @@ Estimated Duration: 2 hours
 Actual Duration:
 
 ## Procedure
-1.
+1. Inputted list of genes from genelist.txt into g:profiler, and selected the Benjamini-Hochberg FDR option for the Significance threshold parameter, and GO biological process, Reactome, and WikiPathways as the Data sources.
+2.
 
 ## Results
 1. What is the top term returned in each data source?
