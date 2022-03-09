@@ -40,6 +40,7 @@ Based on the TnQ values of the top term:
 
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 * Yes, the results changed:
+
 | Geneset | Top term | Number of genes in geneset | Size of intersection | 
 | ---- | ----------- | -----------| ----------- | 
 | GO:BP | antigen processing and presentation | 127 | 43 |
