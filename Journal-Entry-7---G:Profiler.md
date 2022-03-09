@@ -4,7 +4,7 @@ To run a g:profiler enrichment analysis.
 
 Estimated Duration: 2 hours
 
-Actual Duration:
+Actual Duration: 2 hours
 
 ## Procedure
 1. Inputted list of genes from genelist.txt into g:profiler, and selected the Benjamini-Hochberg FDR option for the Significance threshold parameter, and GO biological process, Reactome, and WikiPathways as the Data sources.
