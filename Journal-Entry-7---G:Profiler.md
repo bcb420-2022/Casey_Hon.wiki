@@ -14,6 +14,7 @@ Actual Duration:
 * Q = gene list size
 * TnQ = number of genes that overlap between our gene list and the tested gene-set
 * U = number of genes in the background
+4. Changed settings for size of geneset by adjusting the Term size paramter from 5 to 200.
 
 ## Results
 * There were two genes that were flagged as ambiguous: HLA-DQA1 and SIGLEC5.
@@ -24,19 +25,26 @@ Actual Duration:
 * For WikiPathways (WP): TYROBP causal network in microglia
 
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
-Based on the Q values:
-* GO:BP size = 424
-* REAC size = 331
-* WP size = 286
+
+Based on the T values of the top term:
+* GO:BP size = 2748
+* REAC size = 2041
+* WP size = 63
 
 3. How many genes from our query are found in the above genesets?
+
 Based on the TnQ values of the top term:
 * GO:BP: 287
 * REAC: 218
 * WP: 27
 
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
-
+* Yes, the results changed:
+| Geneset | Top term | Number of genes in geneset | Size of intersection | 
+| ---- | ----------- | -----------| ----------- | 
+| GO:BP | antigen processing and presentation | 127 | 43 |
+| REAC | Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell | 181 | 46 |
+| WP | TYROBP causal network in microglia | 63 | 27 |
 
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
