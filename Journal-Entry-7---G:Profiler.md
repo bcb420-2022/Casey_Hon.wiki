@@ -8,11 +8,26 @@ Actual Duration:
 
 ## Procedure
 1. Inputted list of genes from genelist.txt into g:profiler, and selected the Benjamini-Hochberg FDR option for the Significance threshold parameter, and GO biological process, Reactome, and WikiPathways as the Data sources.
-2.
+2. Looked at Detailed Results tab to see the sorted list of terms for each data source.
+3. Referred to [Over-representation analysis (ORA) practical lab: g:Profiler](https://bioinformaticsdotca.github.io/Pathways_2019_Module2_Lab-GProfiler) from a Bioinformatics.ca workshop to get the following legend:
+# T = gene set size
+# Q = gene list size
+# TnQ = number of genes that overlap between our gene list and the tested gene-set
+# U = number of genes in the background
 
 ## Results
+# There were two genes that were flagged as ambiguous: HLA-DQA1 and SIGLEC5.
+
 1. What is the top term returned in each data source?
+# For GO biological process (GO:BP): immune system process
+# For Reactome (REAC): Immune System
+# For WikiPathways (WP): TYROBP causal network in microglia
+
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+# GO:BP size = 424
+# REAC size = 331
+# WP size = 286
+
 3. How many genes from our query are found in the above genesets?
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
