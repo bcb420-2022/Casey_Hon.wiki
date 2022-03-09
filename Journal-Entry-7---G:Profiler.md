@@ -29,6 +29,8 @@ Actual Duration:
 * WP size = 286
 
 3. How many genes from our query are found in the above genesets?
+
+
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
