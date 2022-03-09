@@ -17,7 +17,8 @@ Actual Duration:
 4. Changed settings for size of geneset by adjusting the Term size paramter from 5 to 200.
 
 ## Results
-* There were two genes that were flagged as ambiguous: HLA-DQA1 and SIGLEC5.
+* There were two genes that were flagged as ambiguous: HLA-DQA1 and SIGLEC5 (each gene mapped to two different Ensembl IDs). I ignored this but want to note that if I instead choose the Ensembl ID with the most GO annotations for both, the results differed slightly. _The answers below reflect the results when the ambiguous query genes are ignored._
+
 **1. What is the top term returned in each data source?**
 * For GO biological process (GO:BP): immune system process
 * For Reactome (REAC): Immune System
@@ -38,7 +39,7 @@ Based on the TnQ values of the top term:
 * WP: 27
 
 **4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
-* Yes, the results changed:
+Yes, the results changed:
 
 | Geneset | Top term | Number of genes in geneset | Size of intersection | 
 | ---- | ----------- | -----------| ----------- | 
@@ -48,9 +49,14 @@ Based on the TnQ values of the top term:
 
 **5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
 
+The 4 subtypes are: “Differentiated,” “Immunoreactive,” “Mesenchymal,” and “Proliferative” based on the Verhaak et al. 2012 paper. Based on the names of the terms, there are a lot that are related to the immune system, immunity, immunoregulatory interactions, or something along those lines. Therefore I think the list represents the Immunoreactive subtype.
 
 **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
+Yes, it is annotated in the "response to stimulus," "response to stress," "cellular response to stimulus," and "positive regulation of biological process" pathways in GO:BP. It's not annotated in the other two genesets. 
+
 ## Conclusions and Outlook
+g:Profiler was a really easy way to perform the gene set enrichment analysis with just the list of genes. It's great to see that they regularly update data from Ensembl's database too so users can be assured the mapping is up to date.
 
 ## Notes/References
+Verhaak, Roel G W et al. “Prognostically relevant gene signatures of high-grade serous ovarian carcinoma.” The Journal of clinical investigation vol. 123,1 (2013): 517-25. doi:10.1172/JCI65833
