@@ -1,4 +1,5 @@
-# Journal 8 - Differential Gene expression and Preliminary ORA (Assignment 2)
+# Journal 8 - Differential Gene expression and Preliminary ORA 
+
 ## Objective
 To take the normalized expression data from Assignment #1, rank genes according to differential expression, and perform thresholded over-representation analysis to highlight dominant themes in your top set of genes.
 
