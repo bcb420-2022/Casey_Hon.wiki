@@ -8,10 +8,14 @@ Estimated Duration: 10 hours
 Actual Duration:
 
 ## Procedure
-1.
+1. Decide on a model design to be used for calculating differential expression.
+2. Fit a linear model to this design, then compute statistics of differential expression using Empirical Bayes Statistics (Ritchie et al., 2015).
+3. Sort genes by lowest p-values.
 
 ## Results
-
+* I picked to model by sample group since the MDS plot from A1 showed most "clear" clustering in this model compared to others.
+* The null hypothesis in this case is that there is no differential expression across sample groups (healthy control, persons living with HIV, and pre-exposure prophylaxis).
+* 
 
 ## Conclusions and Outlook
 
@@ -28,3 +32,5 @@ Based on answer from Dan D in this [Biostars forum](https://www.biostars.org/p/1
 
 ## References
 Dan D. What is Differential Expression? Biostars [Web]. https://www.biostars.org/p/110676/
+
+Ritchie ME, Phipson B, Wu D, Hu Y, Law CW, Shi W, Smyth GK (2015). “limma powers differential expression analyses for RNA-sequencing and microarray studies.” Nucleic Acids Research, 43(7), e47. doi: 10.1093/nar/gkv007.
