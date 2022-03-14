@@ -11,11 +11,17 @@ Actual Duration:
 1. Decide on a model design to be used for calculating differential expression.
 2. Fit a linear model to this design, then compute statistics of differential expression using Empirical Bayes Statistics (Ritchie et al., 2015).
 3. Sort genes by lowest p-values.
+4. Correct p-values with multiple hypothesis correction.
+5. Show differentially-expressed genes with a volcano plot.
+6. Visualize top hits with heat map.
+
 
 ## Results
 * I picked to model by sample group since the MDS plot from A1 showed most "clear" clustering in this model compared to others.
 * The null hypothesis in this case is that there is no differential expression across sample groups (healthy control, persons living with HIV, and pre-exposure prophylaxis).
-* 
+* I used the Benjamini-Hochberg procedure for multiple hypothesis correction, which has sufficient false discovery rate.
+
+
 
 ## Conclusions and Outlook
 
