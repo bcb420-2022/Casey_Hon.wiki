@@ -15,7 +15,7 @@ Actual Duration:
 
 ## Conclusions and Outlook
 
-## Notes/References
+## Notes
 What is differential expression?
 Based on answer from Dan D in this [Biostars forum](https://www.biostars.org/p/110676/):
 * you have two samples from a patient - one from a kidney tumour biopsy, the other from the patient's other kidney (healthy)
@@ -25,3 +25,6 @@ Based on answer from Dan D in this [Biostars forum](https://www.biostars.org/p/1
 * you would sequence the transcripts from the cells in each sample and then align the sequenced reads to the genome
 * then see which regions of the genome have coverage, and compare the depth of coverage to see which regions have significantly different coverage depth
 * then compare transcripts of interest against a database of known transcripts to determine the differentially expressed genes
+
+## References
+Dan D. What is Differential Expression? Biostars [Web]. https://www.biostars.org/p/110676/
