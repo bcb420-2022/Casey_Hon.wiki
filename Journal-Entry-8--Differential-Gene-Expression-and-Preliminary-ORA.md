@@ -14,14 +14,14 @@ Actual Duration:
 4. Correct p-values with multiple hypothesis correction.
 5. Show differentially-expressed genes with a volcano plot.
 6. Visualize top hits with heat map.
-7. Over-representation Analysis
+7. Run a thresholded gene set enrichment analysis.
 
 
 ## Results
 * I picked to model by sample group since the MDS plot from A1 showed most "clear" clustering in this model compared to others.
 * The null hypothesis in this case is that there is no differential expression across sample groups (healthy control, persons living with HIV, and pre-exposure prophylaxis).
 * I used the Benjamini-Hochberg procedure for multiple hypothesis correction, which has sufficient false discovery rate.
-
+* I chose to use Over-Representation Analysis (ORA) as the gene set enrichment analysis method since it is one of the most widely used and simple (Maleki et al., 2020). 
 
 
 ## Conclusions and Outlook
@@ -49,5 +49,7 @@ What is over-representation analysis? (CCDL for ALSF, 2020).
 CCDL for ALSF. Over-representation analysis - RNA-Seq [Web]. (2020). https://alexslemonade.github.io/refinebio-examples/03-rnaseq/pathway-analysis_rnaseq_01_ora.html#1_Purpose_of_this_analysis
 
 Dan D. What is Differential Expression? Biostars [Web]. https://www.biostars.org/p/110676/
+
+Maleki F, Ovens K, Hogan DJ and Kusalik AJ (2020) Gene Set Analysis: Challenges, Opportunities, and Future Research. Front. Genet. 11:654. doi: 10.3389/fgene.2020.00654
 
 Ritchie ME, Phipson B, Wu D, Hu Y, Law CW, Shi W, Smyth GK (2015). “limma powers differential expression analyses for RNA-sequencing and microarray studies.” Nucleic Acids Research, 43(7), e47. doi: 10.1093/nar/gkv007.
