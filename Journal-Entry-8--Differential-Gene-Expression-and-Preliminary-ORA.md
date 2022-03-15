@@ -1,5 +1,7 @@
 # Journal 8 - Differential Gene Expression and Preliminary ORA 
 
+HTML Notebook: https://github.com/bcb420-2022/Casey_Hon/blob/main/A2_CaseyHon.html
+
 ## Objective
 To take the normalized expression data from Assignment #1, rank genes according to differential expression, and perform thresholded over-representation analysis to highlight dominant themes in your top set of genes.
 
