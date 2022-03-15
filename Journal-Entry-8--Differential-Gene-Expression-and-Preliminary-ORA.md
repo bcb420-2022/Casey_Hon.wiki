@@ -23,7 +23,7 @@ Actual Duration:
 * I used the Benjamini-Hochberg procedure for multiple hypothesis correction, which has sufficient false discovery rate.
 * I chose to use Over-Representation Analysis (ORA) as the gene set enrichment analysis method since it is one of the most widely used and simple (Maleki et al., 2020). 
 * Used the g:Profiler through R to conduct the ORA. This web browser and package is super well-developed and extremely quick, surprisingly.
-
+* Deciding on which gene annotations to include in my g:Profiler analysis was a bit tricky. I decided to research a bit more on my data and it's associated paper to see what I should expect and to help filter out unnecessary gene annotation datasets, such as TRANSFAC which is for transcription factors that would not be relevant for my dataset.
 
 ## Conclusions and Outlook
 
