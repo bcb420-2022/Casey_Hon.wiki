@@ -15,7 +15,7 @@ Actual Duration:
 5. Show differentially-expressed genes with a volcano plot.
 6. Visualize top hits with heat map.
 7. Run a thresholded gene set enrichment analysis.
-
+8. Interpret results.
 
 ## Results
 * I picked to model by sample group since the MDS plot from A1 showed most "clear" clustering in this model compared to others.
