@@ -5,7 +5,7 @@ To take the normalized expression data from Assignment #1, rank genes according 
 
 Estimated Duration: 10 hours
 
-Actual Duration:
+Actual Duration: 25 hours
 
 ## Procedure
 1. Decide on a model design to be used for calculating differential expression.
@@ -26,7 +26,7 @@ Actual Duration:
 * Deciding on which gene annotations to include in my g:Profiler analysis was a bit tricky. I decided to research a bit more on my data and it's associated paper to see what I should expect and to help filter out unnecessary gene annotation datasets, such as TRANSFAC which is for transcription factors that would not be relevant for my dataset.
 
 ## Conclusions and Outlook
-
+This project was really interesting and I learned a lot about the process of discovering "interesting" genes. I am excited for the next step of further analysis.
 
 ## Notes
 What is differential expression?
