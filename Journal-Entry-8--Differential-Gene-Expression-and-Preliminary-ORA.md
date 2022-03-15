@@ -26,6 +26,7 @@ Actual Duration:
 
 ## Conclusions and Outlook
 
+
 ## Notes
 What is differential expression?
 Based on answer from Dan D in this [Biostars forum](https://www.biostars.org/p/110676/):
@@ -37,7 +38,7 @@ Based on answer from Dan D in this [Biostars forum](https://www.biostars.org/p/1
 * then see which regions of the genome have coverage, and compare the depth of coverage to see which regions have significantly different coverage depth
 * then compare transcripts of interest against a database of known transcripts to determine the differentially expressed genes
 
-What is over-representation analysis?
+What is over-representation analysis? (CCDL for ALSF, 2020).
 * a method to determine if a set of genes shares more or fewer genes with gene sets/pathways than we would expect by chance
 * pathway analysis = uses predetermined sets of genes that are related or coordinated in their expression in some way to interpret a high-throughput experiment
 * The rationale for performing pathway analysis is that looking at the pathway-level may be more biologically meaningful than considering individual genes, especially if a large number of genes are differentially expressed between conditions of interest. 
