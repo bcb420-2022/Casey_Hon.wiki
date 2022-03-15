@@ -22,6 +22,7 @@ Actual Duration:
 * The null hypothesis in this case is that there is no differential expression across sample groups (healthy control, persons living with HIV, and pre-exposure prophylaxis).
 * I used the Benjamini-Hochberg procedure for multiple hypothesis correction, which has sufficient false discovery rate.
 * I chose to use Over-Representation Analysis (ORA) as the gene set enrichment analysis method since it is one of the most widely used and simple (Maleki et al., 2020). 
+* Used the g:Profiler through R to conduct the ORA. This web browser and package is super well-developed and extremely quick, surprisingly.
 
 
 ## Conclusions and Outlook
