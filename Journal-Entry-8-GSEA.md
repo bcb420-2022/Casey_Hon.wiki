@@ -9,7 +9,8 @@ Actual Duration:
 ## Procedure
 1. Install gsea jar and Java.
 2. Download protocol files from Bader lab genesets.
-3. Followed Enrichment Map Protocol
+3. Followed Enrichment Map Protocol up until step 2.5.
+4. Interpret result files.
 
 ## Results
 **1. Explain the reasons for using each of the above parameters.**
@@ -20,11 +21,30 @@ Actual Duration:
 * Gene set permutation is used for statistical test calculations. By calculating the test statistics for each permutation of the gene set and then calculating a new statistic for each category, this allows for a more stringent assessment of significance and fewer false positives (GSEA, n.d.). 
 
 **2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:**
+
 **a. What is its pvalue, ES, NES and FDR associated with it.**
+
 **b. How many genes in its leading edge?**
+
 **c. What is the top gene associated with this geneset.**
 
+* For the Mesenchymal subtype: I looked at the gsea report for positive scores. The top gene set returned was HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION.
+** a. The p-value is 0.0, ES is 0.8635254, NES is 2.5444539, and FDR is 0.0. I think the p-value and FDR are not actually absolute 0 but were rounded to 0.0.
+
+** b. 145
+
+** c. FBN1
+
+* For the Immunoreactive subtype: I looked at the report for negative scores. The top gene set returned was HALLMARK_INTERFERON_ALPHA_RESPONSE.
+** a. The p-value is 0.0, ES is -0.85694104, NES is -2.8643172, and FDR is 0.0. Again I'm guessing the p-value and FDR were rounded to 0 and not absolute.
+
+** b. 79
+
+** c. PROCR
+
+
 ## Conclusions and Outlook
+I found GSEA to be very user-friendly. For future reference, the User Guide is helpful: https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
 
 ## Notes
 * GSEA = gene set enrichment analysis, a computational method that determines whether an a priori defined set of genes shows statistically significant, concordant differences between two biological states (phenotypes).
