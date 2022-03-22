@@ -29,18 +29,16 @@ Actual Duration: 3 hours
 **c. What is the top gene associated with this geneset.**
 
 * For the Mesenchymal subtype: I looked at the gsea report for positive scores. The top gene set returned was HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION.
-** a. The p-value is 0.0, ES is 0.8635254, NES is 2.5444539, and FDR is 0.0. I think the p-value and FDR are not actually absolute 0 but were rounded to 0.0.
-
-** b. 145
-
-** c. FBN1
+    * a. The p-value is 0.0, ES is 0.8635254, NES is 2.5444539, and FDR is 0.0. I think the p-value and FDR are not actually absolute 0 but were rounded to 0.0.
+    * b. 145
+    * c. FBN1
 
 * For the Immunoreactive subtype: I looked at the report for negative scores. The top gene set returned was HALLMARK_INTERFERON_ALPHA_RESPONSE.
-** a. The p-value is 0.0, ES is -0.85694104, NES is -2.8643172, and FDR is 0.0. Again I'm guessing the p-value and FDR were rounded to 0 and not absolute.
+    * a. The p-value is 0.0, ES is -0.85694104, NES is -2.8643172, and FDR is 0.0. Again I'm guessing the p-value and FDR were rounded to 0 and not absolute.
 
-** b. 79
+    * b. 79
 
-** c. PROCR
+    * c. PROCR
 
 
 ## Conclusions and Outlook
