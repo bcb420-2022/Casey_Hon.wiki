@@ -7,7 +7,9 @@ Estimated Duration: 2 hours
 Actual Duration:
 
 ## Procedure
-1.
+1. Install gsea jar and Java.
+2. Download protocol files from Bader lab genesets.
+3. Followed Enrichment Map Protocol
 
 ## Results
 1. Explain the reasons for using each of the above parameters.
