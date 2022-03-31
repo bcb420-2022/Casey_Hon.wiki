@@ -1,4 +1,4 @@
-# Journal 9 - Dataset Pathway and Network Analysis
+# Journal 10 - Dataset Pathway and Network Analysis
 ## Objective
 Perform non-thresholded pathway analysis on ranked data, then summarize and visualize results with Cytoscape and Enrichment map pipeline.
 
