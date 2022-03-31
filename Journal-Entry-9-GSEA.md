@@ -1,4 +1,4 @@
-# Journal Entry 8 - GSEA
+# Journal Entry 9 - GSEA
 ## Objective
 Perform a GSEA preranked analysis for the mesenchymal and immunoreactive ovarian cancer subtypes.
 
