@@ -16,3 +16,22 @@ Actual Duration:
 ## Conclusions and Outlook
 
 ## Notes/References
+([Pathway Analysis vs Gene Set Analysis: What is the Difference and When Should I Use Each?](https://advaitabio.com/ipathwayguide/pathway-analysis-vs-gene-set-analysis/)
+* Similarity - Both pathway analysis and gene set analysis aim to take gene expression levels and existing knowledge about the given organism to find underlying biological processes and mechanisms
+* Differences:
+** Pathway = description of mechanisms or phenomena, usually visualized by a graph.
+*** Example: signaling, metabolic, etc.
+** Gene sets = unordered, unstructured collection of genes. Can be associated with a specific biological process (e.g. cell cycle), location (e.g. on a certain chromosome), disease (e.g. a cancer), or even a set of genes present in a certain pathway (e.g. 128 genes involved in KEGG cell cycle pathway).
+*** Nothing that actually defines a gene set, it could be completely arbitrary.
+
+* When to use Pathway Analysis:
+1. You want to know about how genes are known to interact
+2. You want to take advantage of sizes and directions of measured expression changes (like with ORA)
+3. You want to account for type and direction of interactions on a pathway
+4. You want to predict or explain downstream or pathway-level effects
+5. You are looking for mechanisms that are specifically affected in your experiment
+6. You want your results to be based on most recent knowledge
+
+* When to use Gene Set Analysis:
+1. Want to get quick, easy-to-understand answers
+2. You have arbitrarily defined gene sets
