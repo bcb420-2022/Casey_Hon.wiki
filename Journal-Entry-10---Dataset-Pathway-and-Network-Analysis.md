@@ -8,7 +8,10 @@ Actual Duration:
 
 ## Procedure
 1. Conduct non-thresholded gene set enrichment analysis with ranked set of genes from A2.
-2. Create an enrichment map.
+2. Install Cytoscape
+3. Install EnrichmentMap as Cytoscape App.
+
+Create an enrichment map.
 
 ## Results
 
