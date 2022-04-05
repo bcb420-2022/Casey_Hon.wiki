@@ -20,6 +20,7 @@ Actual Duration:
 * Used the AutoAnnotate and WikiPathways apps in Cytoscape.
 
 ## Conclusions and Outlook
+I found Cytoscape and EnrichmentMap to be great to use especially with the pipeline documentation that guided me through the steps. The only thing I wonder is why there aren't legends automatically created, beyond just the initial EnrichmentMap ones. I also resorted to manually annotating nodes/edges but I wish there were easier, automated ways to annotate.
 
 ## Notes
 ([Pathway Analysis vs Gene Set Analysis: What is the Difference and When Should I Use Each?](https://advaitabio.com/ipathwayguide/pathway-analysis-vs-gene-set-analysis/)
