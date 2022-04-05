@@ -10,18 +10,19 @@ Actual Duration:
 1. Conduct non-thresholded gene set enrichment analysis with ranked set of genes from A2.
 2. Install Cytoscape
 3. Install EnrichmentMap as Cytoscape App.
-
-Create an enrichment map.
+4. Create an enrichment map.
 
 ## Results
 * Followed this EnrichmentMap pipeline to create my networks: https://cytoscape.org/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/11/5
 * To adjust to create a more visually-clear network, I followed this protocol: https://baderlab.github.io/EnrichmentMap_Protocol/b-organization-and-clarification-of-the-network.html
+
 ** Because some of my network groupings were too interconnected, I increased the edge cutoff to reduce the number of edges in the clusters.
 
+* Used the AutoAnnotate and WikiPathways apps in Cytoscape.
 
 ## Conclusions and Outlook
 
-## Notes/References
+## Notes
 ([Pathway Analysis vs Gene Set Analysis: What is the Difference and When Should I Use Each?](https://advaitabio.com/ipathwayguide/pathway-analysis-vs-gene-set-analysis/)
 * Similarity - Both pathway analysis and gene set analysis aim to take gene expression levels and existing knowledge about the given organism to find underlying biological processes and mechanisms
 * Differences:
@@ -41,3 +42,8 @@ Create an enrichment map.
 * When to use Gene Set Analysis:
 1. Want to get quick, easy-to-understand answers
 2. You have arbitrarily defined gene sets
+
+## References
+Kucera, M.; Isserlin, R.; Arkhangorodsky, A., Bader, G. D. (2016). AutoAnnotate: A Cytoscape app for summarizing networks with semantic annotations. 5:1717. 10.12688/f1000research.9090.1
+
+Martens M, Ammar A, Riutta A, Waagmeester A, Slenter DN, Hanspers K, Miller RA, Digles D, Lopes EN, Ehrhart F, Dupuis LJ, Winckers LA, Coort SL, Willighagen EL, Evelo CT, Pico AR, Kutmon M. (2021). WikiPathways: connecting communities Nucleic Acids Research. 49(D1): D613–D621. doi.org/10.1093/nar/gkaa1024
