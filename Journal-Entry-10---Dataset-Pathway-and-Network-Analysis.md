@@ -15,7 +15,8 @@ Create an enrichment map.
 
 ## Results
 * Followed this EnrichmentMap pipeline to create my networks: https://cytoscape.org/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/11/5
-
+* To adjust to create a more visually-clear network, I followed this protocol: https://baderlab.github.io/EnrichmentMap_Protocol/b-organization-and-clarification-of-the-network.html
+** Because some of my network groupings were too interconnected, I increased the edge cutoff to reduce the number of edges in the clusters.
 
 
 ## Conclusions and Outlook
