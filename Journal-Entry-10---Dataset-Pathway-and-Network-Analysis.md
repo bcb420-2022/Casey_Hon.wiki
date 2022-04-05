@@ -46,4 +46,4 @@ I found Cytoscape and EnrichmentMap to be great to use especially with the pipel
 ## References
 Kucera, M.; Isserlin, R.; Arkhangorodsky, A., Bader, G. D. (2016). AutoAnnotate: A Cytoscape app for summarizing networks with semantic annotations. 5:1717. 10.12688/f1000research.9090.1
 
-Martens M, Ammar A, Riutta A, Waagmeester A, Slenter DN, Hanspers K, Miller RA, Digles D, Lopes EN, Ehrhart F, Dupuis LJ, Winckers LA, Coort SL, Willighagen EL, Evelo CT, Pico AR, Kutmon M. (2021). WikiPathways: connecting communities Nucleic Acids Research. 49(D1): D613–D621. doi.org/10.1093/nar/gkaa1024
+Martens, M.; Ammar, A.; Riutta, A.; Waagmeester, A.; Slenter, D. N.; Hanspers, K.; Miller, R. A.; Digles, D.; Lopes, E. N.; Ehrhart, F.; Dupuis, L. J.; Winckers, L. A.; Coort, S. L.; Willighagen, E. L.; Evelo, C. T.; Pico, A. R.; Kutmon, M. (2021). WikiPathways: connecting communities Nucleic Acids Research. 49(D1): D613–D621. doi.org/10.1093/nar/gkaa1024
