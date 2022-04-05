@@ -26,10 +26,10 @@ I found Cytoscape and EnrichmentMap to be great to use especially with the pipel
 ([Pathway Analysis vs Gene Set Analysis: What is the Difference and When Should I Use Each?](https://advaitabio.com/ipathwayguide/pathway-analysis-vs-gene-set-analysis/)
 * Similarity - Both pathway analysis and gene set analysis aim to take gene expression levels and existing knowledge about the given organism to find underlying biological processes and mechanisms
 * Differences:
-** Pathway = description of mechanisms or phenomena, usually visualized by a graph.
-*** Example: signaling, metabolic, etc.
-** Gene sets = unordered, unstructured collection of genes. Can be associated with a specific biological process (e.g. cell cycle), location (e.g. on a certain chromosome), disease (e.g. a cancer), or even a set of genes present in a certain pathway (e.g. 128 genes involved in KEGG cell cycle pathway).
-*** Nothing that actually defines a gene set, it could be completely arbitrary.
+> * Pathway = description of mechanisms or phenomena, usually visualized by a graph.
+> > * Example: signaling, metabolic, etc.
+> * Gene sets = unordered, unstructured collection of genes. Can be associated with a specific biological process (e.g. cell cycle), location (e.g. on a certain chromosome), disease (e.g. a cancer), or even a set of genes present in a certain pathway (e.g. 128 genes involved in KEGG cell cycle pathway).
+> > * Nothing that actually defines a gene set, it could be completely arbitrary.
 
 * When to use Pathway Analysis:
 1. You want to know about how genes are known to interact
