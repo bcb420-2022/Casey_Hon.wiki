@@ -14,6 +14,8 @@ Actual Duration:
 Create an enrichment map.
 
 ## Results
+* Followed this EnrichmentMap pipeline to create my networks: https://cytoscape.org/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/11/5
+
 
 
 ## Conclusions and Outlook
