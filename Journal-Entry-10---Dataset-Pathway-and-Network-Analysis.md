@@ -1,10 +1,13 @@
 # Journal 10 - Dataset Pathway and Network Analysis
+
+HTML Notebook: https://github.com/bcb420-2022/Casey_Hon/blob/main/A3_CaseyHon.html
+
 ## Objective
 Perform non-thresholded pathway analysis on ranked data, then summarize and visualize results with Cytoscape and Enrichment map pipeline.
 
 Estimated Duration: 10 hours
 
-Actual Duration:
+Actual Duration: 15 hours
 
 ## Procedure
 1. Conduct non-thresholded gene set enrichment analysis with ranked set of genes from A2.
