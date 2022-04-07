@@ -19,5 +19,8 @@ Actual Duration: 3 hours
 ## Conclusions and Outlook
 * My report is found at: https://github.com/bcb420-2022/Casey_Hon/blob/main/A2_CaseyHon.html
 
-## Notes/References
-* Aim of normalization: to remove systematic technical effects that occur in the data to ensure that technical bias has minimal impact on the results [[Robinson, M. D., Oshlack, A. A scaling normalization method for differential expression analysis of RNA-seq data (2010). Genome Biology 11:R25]]
+## Notes
+* Aim of normalization: to remove systematic technical effects that occur in the data to ensure that technical bias has minimal impact on the results 
+
+## References
+[[Robinson, M. D., Oshlack, A. A scaling normalization method for differential expression analysis of RNA-seq data (2010). Genome Biology 11:R25]]
