@@ -25,6 +25,8 @@ Actual Duration: 15 hours
 ## Conclusions and Outlook
 I found Cytoscape and EnrichmentMap to be great to use especially with the pipeline documentation that guided me through the steps. The only thing I wonder is why there aren't legends automatically created, beyond just the initial EnrichmentMap ones. I also resorted to manually annotating nodes/edges but I wish there were easier, automated ways to annotate.
 
+**Insight!** I kept running into issues with file paths, which would work when I knit on my computer but not on Docker! I have to remember to not use absolute paths and instead replace with "./file-name"
+
 ## Notes
 ([Pathway Analysis vs Gene Set Analysis: What is the Difference and When Should I Use Each?](https://advaitabio.com/ipathwayguide/pathway-analysis-vs-gene-set-analysis/)
 * Similarity - Both pathway analysis and gene set analysis aim to take gene expression levels and existing knowledge about the given organism to find underlying biological processes and mechanisms
