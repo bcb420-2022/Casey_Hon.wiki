@@ -14,7 +14,3 @@ Actual Duration: 4 hours
 ## Results
 * Originally had 60k+ genes, filtering left just under 14k genes. There were also 16 duplicated genes originally, filtering out low count genes left only 8 duplicates. 
 * Upon manually looking up the duplicates on NCBI, at least most of the duplicates seem to be due to the genes having the same first part of the name.
-
-## Conclusions and Outlook
-
-## Notes/References
