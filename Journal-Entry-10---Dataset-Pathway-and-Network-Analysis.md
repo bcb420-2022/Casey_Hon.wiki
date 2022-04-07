@@ -23,7 +23,7 @@ Actual Duration: 15 hours
 * Used the AutoAnnotate and WikiPathways apps in Cytoscape.
 
 ## Conclusions and Outlook
-I found Cytoscape and EnrichmentMap to be great to use especially with the pipeline documentation that guided me through the steps. The only thing I wonder is why there aren't legends automatically created, beyond just the initial EnrichmentMap ones. I also resorted to manually annotating nodes/edges but I wish there were easier, automated ways to annotate.
+I found Cytoscape and EnrichmentMap to be great to use especially with the pipeline documentation that guided me through the steps. The only thing I wonder is why there aren't legends automatically created, beyond just the initial EnrichmentMap ones. I also resorted to manually annotating nodes/edges but I wish there were easier, automated ways to annotate. I was also surprised that you could so easily move around the nodes/edges, and I wonder whether there would be any loss of information there?
 
 **Insight!** I kept running into issues with file paths, which would work when I knit on my computer but not on Docker! I have to remember to not use absolute paths and instead replace with "./file-name"
 
