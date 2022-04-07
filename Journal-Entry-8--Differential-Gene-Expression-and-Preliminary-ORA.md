@@ -29,7 +29,8 @@ Actual Duration: 25 hours
 
 ## Conclusions and Outlook
 This project was really interesting and I learned a lot about the process of discovering "interesting" genes. I am excited for the next step of further analysis.
-***Insight!** Out of the three assignments, I felt most confident about this one (Assignment #2) because there was so much documentation online about differential gene expression/ORA, the steps to do so in R, and supporting forums as seen by my notes to help me understand what I was doing and why. I know bioinformatics is a "newer" field and so often I'll open a Biostars post and see it barely has any feasible answers or are super outdated from 2005. I'm excited to see the progress in the future and how much more efficient our work as bioinformaticians can get one day.
+
+**Insight!** Out of the three assignments, I felt most confident about this one (Assignment #2) because there was so much documentation online about differential gene expression/ORA, the steps to do so in R, and supporting forums as seen by my notes to help me understand what I was doing and why. I know bioinformatics is a "newer" field and so often I'll open a Biostars post and see it barely has any feasible answers or are super outdated from 2005. I'm excited to see the progress in the future and how much more efficient our work as bioinformaticians can get one day.
 
 ## Notes
 What is differential expression?
