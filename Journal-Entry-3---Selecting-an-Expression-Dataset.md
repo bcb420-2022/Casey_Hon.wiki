@@ -15,7 +15,7 @@ Actual Duration: 4 hours
 
 Dataset of interest: [GSE101521: Whole-transcriptome brain expression and exon-usage profiling in major depression and suicide](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE101521)
 
-* Had a hard time identifying one that fit into the Assignment requirements without properly understanding how to read the GEO Accession pages and identifying the number of biological replicates, etc. So it took me a couple tries to get a dataset approved.
+* **Insight!** I had a hard time identifying one that fit into the Assignment requirements without properly understanding how to read the GEO Accession pages and identifying the number of biological replicates, etc. So it took me a couple tries to get a dataset approved.
 * What helped was sorting the datasets by "Expression profiling by high throughput sequencing" as the _Experiment Type_ and then checking the _Samples_ to see whether there were biological replicates. I also looked over the Supplementary Data files when choosing a dataset to see what the data looked like to ensure they were mapped to unique identifiers and had enough replicates.
 * I also clarified what biological replicates means, which is groups of samples that have the same condition or control. In my case, the classification is non-psychiatric controls (CON, N=29), DSM-IV major depressive disorder suicides (MDD-S, N=21) and MDD non-suicides (MDD, N=9). 
 
